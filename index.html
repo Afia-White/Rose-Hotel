@@ -3,29 +3,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ROSE HOTEL</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Home - Rose-Hotel</title>
+    
+  <!-- Animate & Bootstrap -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Owl Carousel CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"/>
+
+  <!-- Your custom styles -->
+  <link rel="stylesheet" href="./sheetsheets/style.css">
+  <link rel="stylesheet" href="./stylesheets/aboutpage.css">
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- Owl Carousel JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
 </head>
 <body>
-    <header class="header">
-        <div>
-            <h1>ROSE HOTEL</h1>
+  <section class="home">
+    <nav class="nav">
+      <img class="logo" src="./images/logo(1).png" alt="">
+      <h1 class="hotel">ROSE HOTEL</h1>
+      <div class="services">
+        <ul>
+          <a class="activities" href="index.html">Home</a>
+          <a class="activities2" href="aboutpage.html">About</a>
+          <a class="activities3" href="services.html">Services</a>
+          <a class="activities4" href="roomspage.html">Rooms</a>
+          <a class="activities1" href="activities.html">Activities</a>
+          <a class="activities5" href="contactpage.html">Contact</a>
+        </ul>
+        <a href="#" class="btn">Book Now</a>
+      </div>
+    </nav>
+  </section>
+  <section>
+    <div data-aos="fade-left" class="carousel-container" >
+        <!-- Radio buttons -->
+        <input type="radio" name="carousel" id="slide1" checked>
+        <input type="radio" name="carousel" id="slide1">
+        <input type="radio" name="carousel" id="slide2">
+        <input type="radio" name="carousel" id="slide3">
+        <input type="radio" name="carousel" id="slide4">
+        <!-- Slides -->
+        <div class="slides">
+          <div class="slide">
+            <img src="./images/library.jpg" alt="Fashion 1">
+            <div class="caption">THE LIBRARY. 🍂</div>
+          </div>
+          <div class="slide">
+            <img src="./images/swimming-pool.jpg" alt="Fashion 2">
+              <div class="caption">FEEL THE ATMOSPHERE OUTSIDE WITH SWIMMING. 🕶️</div>
+          </div>
+          <div class="slide">
+            <img src="./images/resturant-1.jpg" alt="Fashion 3">
+            <div class="caption">DELICIOUS AND HEALTHY MEAL IS HERE. ✨</div>
+          </div>
+          <div class="slide">
+            <img src="./images/fitness.jpg" alt="Fashion 4">
+            <div class="caption">BE HEALTHY WITH YOUR FITTING PLACE. 👟</div>
+          </div>
         </div>
-        <nav class="nav">
-            <a class="home" href="">Home</a>
-            <a class="about" href="">About</a>
-            <a class="services" href="">Services</a>
-            <a class="contact" href="">Contact</a>
-        </nav>
-    </header>
-    <section class="section">
-        <div class="div">
-            <h1>ABOUT US</h1>
-           <div>
-             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias aliquam molestiae ea eum nam, provident aliquid reiciendis. Tempora est reiciendis, nostrum accusamus alias aperiam commodi sunt cum nulla, repudiandae assumenda! Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo, ratione cupiditate. Recusandae sed fugit provident est quibusdam consequatur ipsum ipsa nemo, distinctio aut, dolores soluta facilis, beatae repudiandae iste ad. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolorem at alias commodi suscipit recusandae quae odit quod sequi. Incidunt qui recusandae atque illo quidem voluptatem dolorum iure error officia dolores. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odit, beatae. Id corrupti beatae hic delectus in deserunt distinctio minus rerum quo itaque non sunt, saepe vero, voluptatibus nam nostrum. Eum?</p>
-             <img class="img" src="./images/light.jpg" alt="">
-           </div>
+        <!-- Navigation dots -->
+        <div class="navigation">
+          <label for="slide1" class="bar"></label>
+          <label for="slide2" class="bar"></label>
+          <label for="slide3" class="bar"></label>
+          <label for="slide4" class="bar"></label>
         </div>
-    </section>
+      </div>
+  </section>
+  <section>
+    <div>
+      <h1 class="about">ABOUT US</h1>
+      <div>
+        <img class="image" src="./images/light.jpg" alt="">
+        <p class="home">This is a simple hotel created to all.It feels like a home.When you are away from your  house,you can book a room and stay  here,you will like it,<br>it is fantastic.The director created it as a memorial to remember her mother,who has done so much for her. Lorem ipsum dolor sit amet<br> consectetur adipisicing elit. Consectetur consequuntur corporis sapiente nisi accusantium explicabo vel delectus? Perspiciatis dolor quisquam<br> unde adipisci, placeat labore saepe corrupti, ullam, molestias a consequatur. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nisi vero<br> magnam nesciunt unde voluptate facere esse illum laudantium? Facere fuga atque dolor sed voluptates reiciendis quasi velit est nostrum<br> quibusdam. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Doloribus facere architecto quibusdam veniam nisi voluptas, delectus,<br> non alias dolorum temporibus consectetur numquam minus ipsam voluptates voluptatem dolor porro distinctio quia.</p>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div>
+      <h1>OUR SERVICES</h1>
+      <div class="network">
+        <p>Network Services</p>
+        <button class="button1 button2">95</button>
+        <p>Food Quality</p>
+        <button class="button1 button3">100%</button>
+        <p>Swimming Lessons & Swimming</p>
+        <button class="button1 button4"></button>
+        <p class="rooms">Rooms Quality</p>
+        <button class="button1 button5"></button>
+        <p class="atmosphere">Atmosphere</p>
+        <button class="button1 button6"></button>
+        <p class="lesson">Music Lesson</p>
+        <button class="button1 button7"></button>
+      </div>
+    </div>
+  </section>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> 
 </body>
 </html>

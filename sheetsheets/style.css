@@ -1,0 +1,253 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Nav */
+.logo{
+  border-radius:50%;
+  height:50px;
+  width:50px;
+}
+
+.nav{
+  background-color:pink;
+  height:50px;
+  position:relative;
+  left: -345px;
+  top:100px;
+}
+
+.hotel{
+  color: blue;
+  position:relative;
+  left:60px;
+  bottom:46px;
+}
+
+.activities{
+  color:purple;
+  text-decoration: none;
+  position: relative;
+  left:700px;
+  bottom:75px;
+}
+
+.activities1{
+  color:purple;
+  text-decoration: none;
+  position: relative;
+  right:-820px;
+  bottom:75px;
+}
+
+.activities2{
+  color:purple;
+  text-decoration: none;
+  position: relative;
+  right:-750px;
+  bottom:75px;
+}
+
+.activities3{
+  color:purple;
+  text-decoration: none;
+  position: relative;
+  right:-780px;
+  bottom:75px;
+}
+
+.activities4{
+  color:purple;
+  position: relative;
+  right:-800px;
+  bottom:75px;
+  text-decoration: none;
+}
+
+.activities5{
+  position: relative;
+  right:-830px;
+  bottom:75px;
+  color: purple;
+  text-decoration: none;
+}
+
+.btn {
+      padding: 8px 18px;
+      background:black;
+      color: white;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: 500;
+      transition: translate 0.3s ease;
+      position: relative;
+      left:1150px;
+      bottom:90px;
+    }
+/* carousel */
+.carousel-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+input[type=radio] {
+  display: none;
+}
+
+.slides {
+  display: flex;
+  background-size: cover;
+  transition: transform 0.6s ease;
+}
+
+.slide {
+  width: 100%;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.slide img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.caption {
+  position: absolute;
+  bottom: 40px;
+      left: 30px;
+      background: rgba(0,0,0,0.5);
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-size: 1.2rem;
+    }
+
+    /* Slide control */
+    #slide1:checked ~ .slides { transform: translateX(0%); }
+    #slide2:checked ~ .slides { transform: translateX(-100%); }
+    #slide3:checked ~ .slides { transform: translateX(-200%); }
+    #slide4:checked ~ .slides { transform: translateX(-300%); }
+
+/* Navigation dots */
+.navigation {
+      position: absolute;
+      bottom: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 10px;
+    }
+
+    .bar {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: white;
+      opacity: 0.6;
+      cursor: pointer;
+      transition: opacity 0.3s;
+    }
+
+    input[type=radio]:checked + .bar {
+      opacity: 1;
+      background: #e91e63;
+    }
+/* about */
+.about{
+  text-align:center;
+  text-decoration:underline;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color:hotpink;
+}
+
+.image{
+  height:200px;
+  position: relative;
+  top:100px;
+  background-attachment: fixed;
+  opacity: 0.9;
+  cursor: pointer;
+}
+
+.home{
+  position: relative;
+  color:blueviolet;
+  left:345px;
+  bottom:100px;
+}
+/* services*/
+.button1{
+  height:15px;
+  width:300px;
+}
+
+.button2{
+  position: relative;
+  left:120px;
+  bottom:17px;
+  background-color: green;
+  opacity: 0.8;
+  cursor: pointer;
+  /* transition: opacity 0.1s; */
+  transform: translate(-50% -50%);
+}
+
+.button3{
+  position: relative;
+  left:90px;
+  bottom:17px;
+  background-color: grey;
+  background-color:green;
+  opacity: 0.8;
+  cursor: pointer;
+  transition: opacity 0.1s;
+}
+
+.button4{
+  position: relative;
+  left:120px;
+  bottom:17px;
+}
+
+.button5{
+  position: relative;
+  left:898px;
+  bottom:125px;
+}
+
+.button6{
+  position: relative;
+  left:900px;
+  bottom:125px;
+}
+
+.button7{
+  position: relative;
+  left:900px;
+  bottom:127px;
+}
+
+.rooms{
+  position: relative;
+  left:800px;
+  bottom:110px;
+}
+
+.atmosphere{
+  position: relative;
+  left:800px;
+  bottom:110px;
+}
+
+.lesson{
+  position: relative;
+  left:800px;
+  bottom:110px;
+}
